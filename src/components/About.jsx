@@ -12,8 +12,8 @@ const About = () => {
       "Communication", "Teamwork", "Performance Optimization", "Data Structures", "Algorithms"
     ]},
     { category: "Technical Skills", items: [
-      "JavaScript", "Python", "React", "Node.js", 
-      "Express", "HTML/CSS", "Git", "SQL", "OOP",
+      "JavaScript", "Python", "React.js", "Node.js", 
+      "Express.js", "HTML/CSS", "Git", "SQL", "OOPS",
       "TypeScript", "MongoDB", "Next.js", "Tailwind CSS"
     ]}
   ]
@@ -21,9 +21,9 @@ const About = () => {
   const education = [
   {
     institution: "Symbiosis Institute of Technology - Pune",
-    degree: "Electronics and Telecommunication Engineering",
+    degree: "B.Tech in Electronics and Telecommunication Engineering",
     duration: "2021 - 2025",
-    specialization: "Artificial Intelligence and Machine Learning (Specialization)",
+    specialization: "Minors in Artificial Intelligence and Machine Learning (Specialization)",
     specializationDuration: "2023 - 2025"
   }
 ]

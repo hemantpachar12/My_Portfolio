@@ -202,20 +202,14 @@ const Contact = () => {
               ) : (
                 <span className="flex items-center justify-center gap-2">
                   Send Message
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-                  </svg>
                 </span>
               )}
             </button>
-            <p className="text-xs text-gray-400 text-center mt-2">
-              * Required fields
-            </p>
           </div>
         </form>
         
         {/* Divider */}
-        <div className="relative my-8 md:my-12">
+        <div className="relative my-6 md:my-12">
           <div className="absolute inset-0 flex items-center">
             <div className="w-full border-t border-gray-800"></div>
           </div>
@@ -231,7 +225,7 @@ const Contact = () => {
           </p>
           <a 
             href={`mailto:${yourEmail}`}
-            className="inline-block text-sm md:text-lg font-light text-purple-400 hover:text-purple-300 transition duration-200 break-all"
+            className="inline-block text-sm md:text-sm font-light text-purple-400 hover:text-purple-300 transition duration-200 break-all"
           >
             {yourEmail}
           </a>
@@ -248,13 +242,6 @@ const Contact = () => {
               Copy Email
             </button>
           </div>
-          
-          <p className="text-xs md:text-sm text-gray-500 mt-2 flex items-center justify-center gap-1">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-            I typically respond within 24 hours
-          </p>
         </div>
         
         {/* Social/Contact Info */}

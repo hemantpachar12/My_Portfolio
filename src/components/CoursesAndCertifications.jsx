@@ -131,7 +131,7 @@ const CoursesAndCertifications = () => {
                 className="flex flex-col lg:flex-row gap-8 items-center"
               >
                 <div className="flex-1 w-full">
-                  <h4 className="text-xl font-bold text-white mb-3">
+                  <h4 className="text-sm lg:text-xl font-bold text-white mb-3">
                     {certifiedCourses[currentCertIndex].name}
                   </h4>
                   <div className="flex items-center gap-3 mb-4">
@@ -160,16 +160,18 @@ const CoursesAndCertifications = () => {
                   <div className="flex flex-col sm:flex-row gap-4 w-full">
                     <motion.a
                       href={certifiedCourses[currentCertIndex].pdfUrl}
-                      download={`${certifiedCourses[currentCertIndex].name.replace(/\s+/g, '_')}_Certificate.pdf`}
+                      //download={`${certifiedCourses[currentCertIndex].name.replace(/\s+/g, '_')}_Certificate.pdf`}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
                       className="inline-flex items-center justify-center tracking-tighter gap-2 px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-lg font-medium hover:shadow-xl hover:shadow-purple-500/30 transition-all duration-300 w-full sm:w-auto flex-1"
                     >
                       <FaFileDownload />
-                      Certificate PDF
+                      Certificate
                     </motion.a>
                     
-                    {certifiedCourses[currentCertIndex].certificateUrl && (
+                    {/* {certifiedCourses[currentCertIndex].certificateUrl && (
                       <motion.a
                         href={certifiedCourses[currentCertIndex].certificateUrl}
                         target="_blank"
@@ -181,7 +183,7 @@ const CoursesAndCertifications = () => {
                         <FaExternalLinkAlt />
                         View Online
                       </motion.a>
-                    )}
+                    )} */}
                   </div>
                 </div>
                 
@@ -190,13 +192,15 @@ const CoursesAndCertifications = () => {
                     <div className="absolute inset-0 bg-gradient-to-br from-purple-900/90 to-pink-900/90 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10">
                       <motion.a
                         href={certifiedCourses[currentCertIndex].pdfUrl}
-                        download={`${certifiedCourses[currentCertIndex].name.replace(/\s+/g, '_')}_Certificate.pdf`}
+                        //download={`${certifiedCourses[currentCertIndex].name.replace(/\s+/g, '_')}_Certificate.pdf`}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                         className="inline-flex items-center justify-center gap-2 px-4 sm:px-8 py-3 sm:py-4 bg-white text-purple-900 rounded-lg font-bold text-sm sm:text-lg shadow-2xl mx-4 w-[calc(100%-2rem)] sm:w-auto"
                       >
                         <FaDownload />
-                        Download Certificate
+                        Certificate
                       </motion.a>
                     </div>
                     
@@ -215,7 +219,7 @@ const CoursesAndCertifications = () => {
                         </div>
                       ) : (
                         <div className="w-full h-full flex flex-col items-center justify-center p-4 sm:p-8">
-                          <div className="relative w-full max-w-md">
+                          {/* <div className="relative w-full max-w-md">
                             <div className="absolute -inset-4 border-2 border-purple-500/30 rounded-xl rotate-6"></div>
                             <div className="absolute -inset-2 border border-pink-500/20 rounded-xl -rotate-3"></div>
                             
@@ -262,17 +266,17 @@ const CoursesAndCertifications = () => {
                               <span className="text-neutral-400 hidden sm:inline">or click buttons below</span>
                               <span className="text-neutral-400 text-xs sm:hidden">or tap buttons above</span>
                             </p>
-                          </div>
+                          </div> */}
                         </div>
                       )}
                     </div>
                     
-                    <div className="absolute top-4 right-4">
+                    {/* <div className="absolute top-4 right-4">
                       <div className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-3 py-1 rounded-full text-sm font-medium flex items-center gap-1">
                         <FaDownload className="text-xs" />
                         PDF
                       </div>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </motion.div>

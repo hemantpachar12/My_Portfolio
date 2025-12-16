@@ -1,5 +1,5 @@
 import { HERO_CONTENT } from '../constants'
-import profilepic from '../assets/kevinRushProfile1.png'
+import profilepic from '../assets/kevinRushProfile2.png'
 import { motion } from 'framer-motion'
 import { FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa"
 import { FaXTwitter } from "react-icons/fa6"
@@ -148,18 +148,12 @@ const Hero = () => {
                 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => {
-                  // Create download functionality
-                  const link = document.createElement('a');
-                  link.href = '/resume.pdf'; // Make sure resume.pdf is in your public folder
-                  link.download = 'HemantKumar_Resume.pdf'; // Update with your actual name
-                  document.body.appendChild(link);
-                  link.click();
-                  document.body.removeChild(link);
+                  window.open('/resume.pdf', '_blank', 'noopener,noreferrer');
                 }}
                 className="flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-gradient-to-r from-purple-600 to-purple-800 hover:from-purple-700 hover:to-purple-900 text-white font-medium text-base transition-all duration-300 hover:shadow-lg hover:shadow-purple-900/30 group whitespace-nowrap"
               >
                 <FaFileDownload className="transition-transform duration-300 group-hover:scale-110 text-sm sm:text-base" />
-                <span className="text-sm sm:text-base">Download Resume</span>
+                <span className="text-sm sm:text-base">Resume</span>
               </motion.button>
               
               <motion.div
@@ -191,7 +185,7 @@ const Hero = () => {
                   >
                     <FaGithub />
                   </motion.a>
-                  <motion.a 
+                  {/* <motion.a 
                     whileHover={{ scale: 1.2, y: -3 }}
                     whileTap={{ scale: 0.9 }}
                     href="https://twitter.com/yourusername" 
@@ -210,7 +204,7 @@ const Hero = () => {
                     className="text-2xl lg:text-3xl text-gray-400 hover:text-purple-400 transition-colors"
                   >
                     <FaInstagram />
-                  </motion.a>
+                  </motion.a> */}
                 </div>
               </motion.div>
             </div>

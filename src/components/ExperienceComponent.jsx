@@ -38,7 +38,7 @@ const ExperienceComponent = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          Experiences
+          Experience
         </motion.span>
       </h2>
       <motion.div
@@ -59,7 +59,7 @@ const ExperienceComponent = () => {
             <div className="w-full max-w-xl lg:w-3/4">
               <h6 className="mb-2 font-semibold">
                 {experience.role} -{" "}
-                <span className="text-sm text-purple-400">{experience.company}</span>
+                <span className="text-md text-purple-400">{experience.company}</span>
               </h6>
               <ul className="mb-4 text-neutral-400 tracking-tighter space-y-2">
                 {experience.description.map((point, pointIndex) => (

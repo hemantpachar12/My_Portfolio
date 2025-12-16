@@ -5,7 +5,7 @@ import project4 from "../assets/projects/project-4.jpg";
 
 export const HERO_CONTENT = `Hi, I’m Hemant Kumar, a software developer with experience in building scalable, responsive, and user-centric web applications. I have hands-on experience delivering a live full-stack project during my internship and a strong foundation in artificial intelligence and machine learning. I enjoy developing data-driven, high-performance solutions that combine clean architecture, and intelligent functionality.`;
 
-export const ABOUT_TEXT = `I am a recent B.Tech graduate in Electronics and Telecommunication Engineering with a specialization in Artificial Intelligence & Machine Learning from Symbiosis Institute of Technology, now pursuing a career as a Software Developer. During my Software Developer Internship at Newnop, I worked on building and maintaining responsive, user-focused web interfaces using React.js, JavaScript, Tailwind CSS, and REST APIs. I collaborated with cross-functional Agile teams, ensuring seamless integration between frontend and backend services while optimizing applications for performance and scalability. Along with technical expertise, I developed strong proficiency in project management and collaboration tools such as Git, Jira, and Agile methodologies, which helped streamline development, manage tasks effectively, and deliver features on time. My experience in using version control, participating in code reviews, and working within sprint cycles has strengthened my ability to contribute effectively in team-driven environments.`;
+export const ABOUT_TEXT = `I am a recent B.Tech graduate in Electronics and Telecommunication Engineering with a specialization in Artificial Intelligence & Machine Learning from Symbiosis Institute of Technology, now pursuing a career as a Software Developer. During my Software Development Internship at Newnop, I worked on building and maintaining responsive, user-focused web interfaces using React.js, JavaScript, Tailwind CSS, and REST APIs. I collaborated with cross-functional Agile teams, ensuring seamless integration between frontend and backend services while optimizing applications for performance and scalability. Along with technical expertise, I developed strong proficiency in project management and collaboration tools such as Git, Jira, and Agile methodologies, which helped streamline development, manage tasks effectively, and deliver features on time. My experience in using version control, participating in code reviews, and working within sprint cycles has strengthened my ability to contribute effectively in team-driven environments.`;
 
 export const EXPERIENCES = [
   {
@@ -91,7 +91,7 @@ export const COURSES = [
     name: "Google Data Analytics",
     platform: "Coursera",
     year: "2024",
-    description: "Focuses on the end-to-end data analysis process, real-world business problem solving, and delivering actionable insights through structured, data-driven approaches.",
+    description: "Focuses on the end-to-end data analysis process, real-world business problem solving, and delivering actionable insights through structured and data-driven approaches.",
     skills: ["SQL", "R", "Tableau", "Spreadsheets (Excel)", "Data Cleaning", "Data Analysis", "Data Visualization", "Exploratory Data Analysis (EDA)", "Data Storytelling"],
     pdfUrl: "/certificates/Coursera 6E8L3RZ5BLAY.pdf", // Add this
     certificateUrl: "https://coursera.org/share/f31f913ae350078b0d48dd4e5bd31a19",
@@ -137,8 +137,8 @@ export const COURSES = [
     year: "2024",
     description: "It covered core cybersecurity concepts, including types of cyber threats and attacks, vulnerabilities, security principles, risk management, basic cryptography, access control, network security fundamentals, and best practices for protecting systems, data, and users in real-world environments.",
     skills: ["Cybersecurity Fundamentals", "Threat & Vulnerability Analysis", "Network Security Basics", "Security Principles & Best Practices", "Risk Management"],
-    pdfUrl: "/certificates/i21070123032_certificate.pdf", // Add this
-    certificateUrl: "Not Available",
+    pdfUrl: "/certificates/21070123032_certificate.pdf", // Add this
+    certificateUrl: "0",
     courseUrl: "https://frontendmasters.com/courses/javascript-advanced",
     previewUrl: "/certificates/Introduction_to_Cybersecurity.png",
   },

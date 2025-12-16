@@ -19,9 +19,9 @@ const Navbar = () => {
   const navLinks = [
   { name: "Home", id: "hero" },
   { name: "About", id: "about" },
-  { name: "Technologies", id: "technologies" },
-  { name: "Experiences", id: "experience" },
+  { name: "Experience", id: "experience" },
   { name: "Projects", id: "projects" },
+  { name: "Technologies", id: "technologies" },
   { name: "Contact", id: "contact" },
 ]
   const toggleMenu = () => {
@@ -69,12 +69,14 @@ const Navbar = () => {
         <div className="hidden md:flex items-center">
           <a
             href="/resume.pdf" // Replace with your actual resume file path
-            download="HemantKumar_Resume.pdf"
-            className="flex items-center gap-1 px-3 py-2 rounded-full bg-gradient-to-r from-purple-900 to-purple-300 hover:from-purple-700 hover:to-purple-900 text-white font-medium text-sm lg:text-base transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-900/30 group"
+            // download="HemantKumar_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1 px-7 py-2 rounded-full bg-gradient-to-r from-purple-900 to-purple-300 hover:from-purple-700 hover:to-purple-900 text-white font-medium text-sm lg:text-base transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-900/30 group"
           >
             <FaFileDownload className="transition-transform duration-300 group-hover:scale-110" />
             Resume
-            <span className="hidden lg:inline">(PDF)</span>
+            
           </a>
         </div>
 
@@ -142,12 +144,14 @@ const Navbar = () => {
               <div className="pt-4">
                 <a
                   href="/resume.pdf"
-                  download="YourName_Resume.pdf"
+                  // download="YourName_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={closeMenu}
                   className="flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-gradient-to-r from-purple-600 to-purple-800 hover:from-purple-700 hover:to-purple-900 text-white font-medium text-base transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-900/30 group"
                 >
                   <FaFileDownload className="transition-transform duration-300 group-hover:scale-110" />
-                  Download Resume
+                  Resume
                 </a>
               </div>
             </div>

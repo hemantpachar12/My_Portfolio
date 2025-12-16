@@ -40,7 +40,7 @@ const Publications = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          Research Publications
+          Published Research Paper
         </motion.span>
       </h2>
       
@@ -68,7 +68,7 @@ const Publications = () => {
                   {/* Mobile Layout - Top Row for icon and certified badge */}
                   <div className="flex items-start justify-between mb-4 lg:hidden">
                     {/* Icon and Conference Type */}
-                    <div className="flex flex-col items-start">
+                    <div className="flex flex-col items-center ">
                       <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-purple-900/50 to-pink-900/50 flex items-center justify-center border border-purple-700/30 mb-2">
                         {publication.type === 'journal' ? (
                           <FaBook className="text-2xl text-purple-300" />
@@ -86,7 +86,7 @@ const Publications = () => {
 
                     {/* Certified Badge - Right corner on mobile */}
                     {(publication.certificateUrl || publication.awardUrl) && (
-                      <div className="flex flex-col items-end mt-2">
+                      <div className="flex flex-col items-center mt-2">
                         <div className="w-8 h-8 rounded-full bg-gradient-to-r from-yellow-600 to-yellow-400 flex items-center justify-center border border-yellow-500/50 mb-1">
                           <FaCertificate className="text-sm text-white" />
                         </div>
@@ -97,7 +97,7 @@ const Publications = () => {
 
                   {/* Desktop Layout - Same as original */}
                   <div className="hidden lg:block">
-                    <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-purple-900/50 to-pink-900/50 flex items-center justify-center border border-purple-700/30">
+                    <div className="w-20 h-16 rounded-lg bg-gradient-to-br from-purple-900/50 to-pink-900/50 flex items-center justify-center border border-purple-700/30">
                       {publication.type === 'journal' ? (
                         <FaBook className="text-2xl text-purple-300" />
                       ) : publication.type === 'conference' ? (
@@ -193,7 +193,7 @@ const Publications = () => {
                     </div>
                     
                     {/* Metrics and Certificate Status */}
-                    <div className="flex flex-row lg:flex-col gap-3 lg:gap-3">
+                    <div className="flex flex-row lg:flex-col gap-3 lg:gap-3 hidden lg:block">
                       {publication.citations && (
                         <div className="flex-shrink-0">
                           <div className="bg-gradient-to-br from-purple-900/20 to-black/50 rounded-lg p-4 border border-purple-700/20">
@@ -208,6 +208,7 @@ const Publications = () => {
                           </div>
                         </div>
                       )}
+                      <br/>
                       
                       {(publication.certificateUrl || publication.awardUrl) && (
                         <div className="flex-shrink-0 lg:block hidden">
@@ -237,24 +238,11 @@ const Publications = () => {
                           className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-gradient-to-r from-yellow-700 to-yellow-900 text-white rounded-lg text-sm font-medium hover:shadow-lg hover:shadow-yellow-500/20 transition-all duration-300 group lg:flex-initial lg:px-4 lg:py-2"
                         >
                           <FaCertificate className="group-hover:rotate-12 transition-transform duration-300" />
-                          Download Certificate
+                          Certificate
                         </motion.a>
                         
                         {/* Mobile Citation Badge - Right of download button on sm+ screens */}
-                        {publication.citations && (
-                          <div className="hidden sm:block lg:hidden flex-shrink-0">
-                            <div className="bg-gradient-to-br from-purple-900/20 to-black/50 rounded-lg p-3 border border-purple-700/20 min-w-[90px] h-full flex items-center justify-center">
-                              <div className="text-center">
-                                <div className="text-xl font-bold text-white">
-                                  {publication.citations}
-                                </div>
-                                <div className="text-xs text-neutral-400">
-                                  Citations
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        )}
+                        
                       </div>
                     )}
 
@@ -333,7 +321,7 @@ const Publications = () => {
                       </motion.a>
                     )}
                     
-                    {publication.githubUrl && (
+                    {/* {publication.githubUrl && (
                       <motion.a
                         href={publication.githubUrl}
                         target="_blank"
@@ -345,7 +333,7 @@ const Publications = () => {
                         <FaExternalLinkAlt />
                         Code Repository
                       </motion.a>
-                    )}
+                    )} */}
                   </div>
                 </div>
               </div>

@@ -101,14 +101,14 @@ const App = () => {
         <section id="about" className="scroll-mt-24">
           <About />
         </section>
-        <section id="technologies" className="scroll-mt-24">
-          <Technologies />
-        </section>
         <section id="experience" className="scroll-mt-24">
           <Experience />
         </section>
         <section id="projects" className="scroll-mt-24">
           <Projects />
+        </section>
+        <section id="technologies" className="scroll-mt-24">
+          <Technologies />
         </section>
         <section id="contact" className="scroll-mt-24">
           <Contact />
